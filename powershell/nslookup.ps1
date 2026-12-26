@@ -1,3 +1,5 @@
+# Set-ExecutionPolicy -ExecutionPolicy Bypass -Scope Process -Force
+# 
 # nslookup-loop.ps1
 # Runs nslookup for a list of IPs and exports results to CSV in the current directory.
 
